@@ -125,8 +125,6 @@ https://flussonic.mkpnet.ru/tv-64b2c4ff13365817/video.m3u8
 https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
 #EXTINF:-1 group-title="Музыка",МУЗ ТВ
 https://flussonic.mkpnet.ru/tv-4a4cb3e0aac082c9/video.m3u8
-#EXTINF:-1 group-title="Музыка",1HD
-http://176.118.197.101/1HD/index.m3u8
 #EXTINF:-1 group-title="Музыка",Bridge TV
 https://flussonic.mkpnet.ru/tv-ceaa6aa3cc1ea359/video.m3u8
 #EXTINF: -1 group-title="Музыка",Retro Music
@@ -143,8 +141,6 @@ https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
 #EXTINF:-1 group-title="Разные",Большая Азия
 https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
-#EXTINF:-1 group-title="Разные",Ностальгия
-http://176.118.197.101/Nostalgiya/mono.m3u8
 #EXTINF:-1 group-title="Разные",Охота и рыбалка
 https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Разные",viju Explore
@@ -201,42 +197,14 @@ http://176.118.197.101/HCT/index.m3u8
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино",КиноСезон
 http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
-#EXTINF:-1 group-title="Кино",Еврокино
-http://176.118.197.101/Evrokino/index.m3u8
-#EXTINF:-1 group-title="Кино",Иллюзион +
-http://176.118.197.101/Illuzion+/index.m3u8
 #EXTINF:-1 group-title="Кино",SHOT TV
 http://178.134.1.158:8081/shottv/index.m3u8
 #EXTINF:-1 group-title="Кино",Мосфильм. Золотая коллекция
 http://178.134.1.158:8081/mosfilm/index.m3u8
-#EXTINF:-1 group-title="Кино",Комедия
-http://176.118.197.101/Komediya/mono.m3u8
-#EXTINF:-1 group-title="Кино",Любимое кино
-http://176.118.197.101/LubimoeKino/index.m3u8
-#EXTINF:-1 group-title="Кино",Мир Сериала
-http://176.118.197.101/MirSeriala/index.m3u8
-#EXTINF:-1 group-title="Кино",Ретро ТВ
-http://176.118.197.101/Retro/mono.m3u8
 #EXTINF:-1 group-title="Кино",Красная линия
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 group-title="Кино",Техно 24
 http://178.134.1.158:8081/t24/index.m3u8
-#EXTINF:-1 group-title="Кино",Кинопоказ
-http://176.118.197.101/Kinopokaz/mono.m3u8
-#EXTINF:-1 group-title="Кино",Кинокомедия
-http://176.118.197.101/Kinokomediya/index.m3u8
-#EXTINF:-1 group-title="Кино",Киномикс
-http://176.118.197.101/Kinomix/index.m3u8
-#EXTINF:-1 group-title="Кино",Киносерия
-http://176.118.197.101/Kinoseria/mono.m3u8
-#EXTINF:-1 group-title="Кино",Родное кино
-http://176.118.197.101/RodnoeKino/index.m3u8
-#EXTINF:-1 group-title="Кино",Дом Кино
-http://176.118.197.101/Dom_kino/index.m3u8
-#EXTINF:-1 group-title="Кино",Bollywood HD
-http://176.118.197.101/Bollywood_HD/index.m3u8
-#EXTINF:-1 group-title="Кино",Cinema
-http://176.118.197.101/Cinema/index.m3u8
 #EXTINF:-1 group-title="КиноЗал",Смотрим
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v3a1/mono.m3u8
 #EXTINF:-1 group-title="КиноЗал",Твоё ТВ
