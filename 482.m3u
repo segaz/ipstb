@@ -81,6 +81,16 @@ https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33
 https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd/33_85479982/1080p/4eaec8986e2012fb936478856fbf3b4b/4818731006.m3u8?live=15&ref=https://tvstart.ru/ru/pages/start-triumph/
 #EXTINF: -1 group-title="Музыка",МУЗ-ТВ
 udp://@225.77.225.20:5000
+#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
+http://185.46.16.239:8000/Shanson
+#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
+http://185.46.48.18:80/shanson/mono.m3u8
+#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
+https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
+#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
+http://91.205.196.7:8000/play/a01w
+#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
+http://176.113.48.221:8986/118
 #EXTINF: -1 group-title="Музыка",Новое Радио Хит
 http://live.novoeradio.by:8081/live/novoeradio_1080p/chunks.m3u8
 #EXTINF:-1 group-title="Музыка",Страна FM
