@@ -73,14 +73,6 @@ https://rpn3.bozztv.com/dvrfl07/ushba79/tracks-v1a1/mono.ts.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba78/tracks-v1a1/mono.ts.m3u8
 #EXTINF: -1 group-title="Спорт",Матч!
 udp://@225.77.225.3:5000
-#EXTINF:-1 group-title="Спорт" ,Матч! HD
-https://bl.video.matchtv.ru/media/playlist/free_d46d0cf1712c0542ec7fd4f0808f600a_hd/17_89756005/1080/e6bef86de8a133cd7b27deb040758a00/4796141934.m3u8
-#EXTINF:-1 group-title="Спорт" ,Беларусь 5
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/chunklist_w1496692200_b1460000_sleng.m3u8
-#EXTINF:-1 group-title="Спорт" ,Матч! Игра
-http://185.46.16.239:8000/Match_Igra
-#EXTINF:-1 group-title="Спорт" ,Матч! Страна
-http://185.46.16.239:8000/Match_Nash_Sport
 #EXTINF:-1 group-title="Спорт" ,Матч! Футбол 3
 http://185.57.68.33/110/mpegts
 #EXTINF:-1 group-title="Спорт" ,Старт Basket
@@ -99,6 +91,10 @@ http://194.143.148.28:8080/MCM/tracks-v1a1/mono.m3u8
 https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF: -1 group-title="Музыка",Radio M2O 
 https://streamcdnm5-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/index.m3u8
+#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
+https://tinyurl.com/aleks-u-romki-101/86/index.m3u8
+#EXTINF:-1 group-title="Музыка" ,Play-X Шансон
+https://tinyurl.com/aleks-u-romki-101/2254/index.m3u8
 #EXTINF:-1 group-title="Разные",ЛюксТВ Тутаев (8.00-20.00) 
 https://www.lux-tv.ru/tvstream/hls/mystream.m3u8
 #EXTINF:-1 group-title="Разные",Камин
