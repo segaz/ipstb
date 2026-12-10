@@ -99,14 +99,8 @@ http://185.57.68.33:8091/255/index.m3u8
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино",КиноСезон
 http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
-#EXTINF:-1 group-title="Кино",SHOT TV
-http://178.134.1.158:8081/shottv/index.m3u8
-#EXTINF:-1 group-title="Кино",Мосфильм. Золотая коллекция
-http://178.134.1.158:8081/mosfilm/index.m3u8
 #EXTINF:-1 group-title="Кино",Красная линия
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
-#EXTINF:-1 group-title="Кино",Техно 24
-http://178.134.1.158:8081/t24/index.m3u8
 #EXTINF:-1 group-title="КиноЗал",Смотрим
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v3a1/mono.m3u8
 #EXTINF:-1 group-title="КиноЗал",Твоё ТВ
@@ -711,99 +705,99 @@ udp://@239.1.26.178:5000
 udp://@239.1.26.179:5000
 #EXTINF: -1 group-title="RTmc",Муз ТВ
 udp://@239.1.26.180:5000
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Rough
+#EXTINF:-1 group-title="18+",Rough
 http://cdn.adultiptv.net/rough.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Gangbang
+#EXTINF:-1 group-title="18+",Gangbang
 http://cdn.adultiptv.net/gangbang.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Compilation
+#EXTINF:-1 group-title="18+",Compilation
 http://cdn.adultiptv.net/compilation.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Brunette
+#EXTINF:-1 group-title="18+",Brunette
 http://cdn.adultiptv.net/brunette.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Blonde
+#EXTINF:-1 group-title="18+",Blonde
 http://cdn.adultiptv.net/blonde.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Anal
+#EXTINF:-1 group-title="18+",Anal
 http://cdn.adultiptv.net/anal.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Live Cams
+#EXTINF:-1 group-title="18+",Live Cams
 http://cdn.adultiptv.net/livecams.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Russian
+#EXTINF:-1 group-title="18+",Russian
 http://cdn.adultiptv.net/russian.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Russian r
+#EXTINF:-1 group-title="18+",Russian r
 http://live.redtraffic.xyz/russian.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Threesome
+#EXTINF:-1 group-title="18+",Threesome
 http://cdn.adultiptv.net/threesome.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Cuckold
+#EXTINF:-1 group-title="18+",Cuckold
 http://cdn.adultiptv.net/cuckold.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Hardcore
+#EXTINF:-1 group-title="18+",Hardcore
 http://cdn.adultiptv.net/hardcore.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Teen
+#EXTINF:-1 group-title="18+",Teen
 http://cdn.adultiptv.net/teen.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Blowjob
+#EXTINF:-1 group-title="18+",Blowjob
 http://cdn.adultiptv.net/blowjob.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,POV
+#EXTINF:-1 group-title="18+",POV
 http://cdn.adultiptv.net/pov.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Latina
+#EXTINF:-1 group-title="18+",Latina
 http://cdn.adultiptv.net/latina.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Interracial
+#EXTINF:-1 group-title="18+",Interracial
 http://cdn.adultiptv.net/interracial.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Big Ass
+#EXTINF:-1 group-title="18+",Big Ass
 http://cdn.adultiptv.net/bigass.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Fetish
+#EXTINF:-1 group-title="18+",Fetish
 http://cdn.adultiptv.net/fetish.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Big Tits
+#EXTINF:-1 group-title="18+",Big Tits
 http://cdn.adultiptv.net/bigtits.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Big Dick
+#EXTINF:-1 group-title="18+",Big Dick
 http://cdn.adultiptv.net/bigdick.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,MILF
+#EXTINF:-1 group-title="18+",MILF
 http://cdn.adultiptv.net/milf.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Pornstar
+#EXTINF:-1 group-title="18+",Pornstar
 http://cdn.adultiptv.net/pornstar.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Lesbian
+#EXTINF:-1 group-title="18+",Lesbian
 http://cdn.adultiptv.net/lesbian.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Rough
+#EXTINF:-1 group-title="18+",Rough
 http://cdn.adultiptv.net/rough.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Gangbang
+#EXTINF:-1 group-title="18+",Gangbang
 http://cdn.adultiptv.net/gangbang.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Compilation
+#EXTINF:-1 group-title="18+",Compilation
 http://cdn.adultiptv.net/compilation.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Brunette
+#EXTINF:-1 group-title="18+",Brunette
 http://cdn.adultiptv.net/brunette.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Blonde
+#EXTINF:-1 group-title="18+",Blonde
 http://cdn.adultiptv.net/blonde.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Anal
+#EXTINF:-1 group-title="18+",Anal
 http://cdn.adultiptv.net/anal.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Live Cams
+#EXTINF:-1 group-title="18+",Live Cams
 http://cdn.adultiptv.net/livecams.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Russian
+#EXTINF:-1 group-title="18+",Russian
 http://cdn.adultiptv.net/russian.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Russian r
+#EXTINF:-1 group-title="18+",Russian r
 http://live.redtraffic.xyz/russian.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Threesome
+#EXTINF:-1 group-title="18+",Threesome
 http://cdn.adultiptv.net/threesome.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Cuckold
+#EXTINF:-1 group-title="18+",Cuckold
 http://cdn.adultiptv.net/cuckold.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Hardcore
+#EXTINF:-1 group-title="18+",Hardcore
 http://cdn.adultiptv.net/hardcore.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Teen
+#EXTINF:-1 group-title="18+",Teen
 http://cdn.adultiptv.net/teen.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Blowjob
+#EXTINF:-1 group-title="18+",Blowjob
 http://cdn.adultiptv.net/blowjob.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,POV
+#EXTINF:-1 group-title="18+",POV
 http://cdn.adultiptv.net/pov.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Latina
+#EXTINF:-1 group-title="18+",Latina
 http://cdn.adultiptv.net/latina.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Interracial
+#EXTINF:-1 group-title="18+",Interracial
 http://cdn.adultiptv.net/interracial.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Big Ass
+#EXTINF:-1 group-title="18+",Big Ass
 http://cdn.adultiptv.net/bigass.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Fetish
+#EXTINF:-1 group-title="18+",Fetish
 http://cdn.adultiptv.net/fetish.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Big Tits
+#EXTINF:-1 group-title="18+",Big Tits
 http://cdn.adultiptv.net/bigtits.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Big Dick
+#EXTINF:-1 group-title="18+",Big Dick
 http://cdn.adultiptv.net/bigdick.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,MILF
+#EXTINF:-1 group-title="18+",MILF
 http://cdn.adultiptv.net/milf.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Pornstar
+#EXTINF:-1 group-title="18+",Pornstar
 http://cdn.adultiptv.net/pornstar.m3u8
-#EXTINF:-1 group-title="18+" tvg-logo="https://images.vfl.ru/ii/1617354685/93084ac4/33916324.jpg" ,Lesbian
+#EXTINF:-1 group-title="18+",Lesbian
 http://cdn.adultiptv.net/lesbian.m3u8
