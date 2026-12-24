@@ -103,16 +103,6 @@ https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
 https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/1080p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8?live=15&ref=https://tvstart.ru/channels/start-basket-test/
 #EXTINF:-1 group-title="Спорт" ,Старт Триумф
 https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd/33_85479982/1080p/4eaec8986e2012fb936478856fbf3b4b/4818731006.m3u8?live=15&ref=https://tvstart.ru/ru/pages/start-triumph/
-#EXTINF:-1 group-title="Спорт",Ретро ТВ
-https://str2.tvcom.uz/51/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Спорт",Родное кино
-https://str5.tvcom.uz/56/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Спорт",Матч! футбол 1
-http://tv.ttk.mx:9108
-#EXTINF:-1 group-title="Спорт",МАТЧ! Футбол 2
-http://tv.ttk.mx:9111
-#EXTINF:-1 group-title="Спорт",Матч! Футбол 3
-http://tv.ttk.mx:9112
 #EXTINF: -1 group-title="Музыка",МУЗ-ТВ
 udp://@225.77.225.20:5000
 #EXTINF:-1 group-title="Музыка" ,rШансон ТВ
@@ -227,6 +217,7 @@ https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
 https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
 #EXTINF:-1 group-title="Кино",Красная линия
 https://flussonic.mkpnet.ru/tv-3c6edc849aea7c07/video.m3u8
+
 #EXTINF:-1 group-title="Кино",Мужское кино
 https://str2.tvcom.uz/36/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="Кино",Кинохит
@@ -280,6 +271,7 @@ https://str5.tvcom.uz/210/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="Кино",Русский детектив
 https://str5.tvcom.uz/211/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="Кино",Ретро ТВ
+
 https://str2.tvcom.uz/51/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="КиноЗал",Смотрим
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v3a1/mono.m3u8
