@@ -171,6 +171,20 @@ https://flussonic.mkpnet.ru/tv-92fa9d648cab0f3f/video.m3u8
 https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
 #EXTINF:-1 group-title="Разные",Наша Тема
 https://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8
+#EXTINF:-1 group-title="Разные",Охота и рыбалка
+https://str5.tvcom.uz/46/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="Разные",Охотник и Рыболов
+https://str5.tvcom.uz/154/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="Разные",Драйв
+https://str5.tvcom.uz/77/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="Разные",Авто Плюс
+https://str5.tvcom.uz/44/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="Разные",Дикая Охота
+https://str5.tvcom.uz/203/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="Разные",Дикая Рыбалка
+https://str5.tvcom.uz/226/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="Разные",Приключения
+https://str2.tvcom.uz/159/index.m3u8?token=a47f68a410519c236aa2d97aa2563f
 #EXTINF:-1 group-title="Разные",Бобёр
 https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
 #EXTINF:-1 group-title="Кино",Агата Кристи
