@@ -87,17 +87,17 @@ https://flussonic.mkpnet.ru/tv-66968914d630446e/video.m3u8
 udp://@225.77.225.3:5000
 #EXTINF: -1 group-title="Спорт",Матч! Футбол 3 HD
 http://185.57.68.33/110/mpegts
-#EXTINF:-1 group-title="Спорт", МАТЧ! Боец
+#EXTINF:-1 group-title="Спорт", Матч!Боец
 https://flussonic.mkpnet.ru/tv-7a5f996197077375/video.m3u8
-#EXTINF:-1 group-title="Спорт",МАТЧ! Игра
+#EXTINF:-1 group-title="Спорт",Матч! Игра
 https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
-#EXTINF:-1 group-title="Спорт",МАТЧ! Арена
+#EXTINF:-1 group-title="Спорт",Матч! Арена
 https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
-#EXTINF:-1 group-title="Спорт", МАТЧ! Страна
+#EXTINF:-1 group-title="Спорт", Матч! Страна
 https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
-#EXTINF:-1 group-title="Спорт",МАТЧ! Премьер
+#EXTINF:-1 group-title="Спорт",Матч! Премьер
 https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
-#EXTINF:-1 group-title="Спорт",Телеканал КХЛ
+#EXTINF:-1 group-title="Спорт",КХЛ
 https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
 #EXTINF:-1 group-title="Спорт" ,Старт Basket
 https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/1080p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8?live=15&ref=https://tvstart.ru/channels/start-basket-test/
@@ -153,11 +153,11 @@ https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
 https://www.lux-tv.ru/tvstream/hls/mystream.m3u8
 #EXTINF:-1 group-title="Разные",Камин
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u
-#EXTINF:-1 group-title="Разные",Viasat Explore
+#EXTINF:-1 group-title="Разные",viju Explore
 https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
-#EXTINF:-1 group-title="Разные",Viasat History
+#EXTINF:-1 group-title="Разные",viju History
 https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
-#EXTINF:-1 group-title="Разные",Viasat Nature
+#EXTINF:-1 group-title="Разные",viju Nature
 https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 #EXTINF:-1 group-title="Разные",Большая Азия
 https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
@@ -189,23 +189,23 @@ http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 https://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
 #EXTINF:-1 group-title="Кино",Amedia Hit
 https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
-#EXTINF:-1 group-title="Кино",TV1000
+#EXTINF:-1 group-title="Кино",viju TV1000
 https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
-#EXTINF:-1 group-title="Кино",TV1000 Русское Кино
+#EXTINF:-1 group-title="Кино",viju TV1000 Русское Кино
 https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
-#EXTINF:-1 group-title="Кино",TV1000 Action
+#EXTINF:-1 group-title="Кино",viju TV1000 Action
 https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
-#EXTINF:-1 group-title="Кино",Vip Comedy
+#EXTINF:-1 group-title="Кино",viju+ Comedy
 https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
-#EXTINF:-1 group-title="Кино",VIP Megahit HD
+#EXTINF:-1 group-title="Кино",viju+ Megahit HD
 https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
-#EXTINF:-1 group-title="Кино",Vip Premiere
+#EXTINF:-1 group-title="Кино",viju+ Premiere
 https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
 #EXTINF:-1 group-title="Кино",Киносат
 https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
 #EXTINF:-1 group-title="Кино",Киносвидание
 https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
-#EXTINF:-1 group-title="Кино",КиноХит
+#EXTINF:-1 group-title="Кино",Кинохит
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1 group-title="Кино",Русский бестселлер
 https://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
@@ -233,9 +233,9 @@ https://str5.tvcom.uz/64/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 https://str2.tvcom.uz/124/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="Кино",Star Cinema
 https://str2.tvcom.uz/228/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",TV1000
+#EXTINF:-1 group-title="Кино",viju TV1000
 https://str5.tvcom.uz/65/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",VIP Comedy
+#EXTINF:-1 group-title="Кино",viju Comedy
 https://str5.tvcom.uz/219/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="Кино",Дорама
 https://str2.tvcom.uz/80/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
