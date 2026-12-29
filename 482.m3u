@@ -188,9 +188,13 @@ https://str2.tvcom.uz/159/index.m3u8?token=a47f68a410519c236aa2d97aa2563f
 #EXTINF:-1 group-title="Разные",Бобёр
 https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
 #EXTINF:-1 group-title="Кино",Агата Кристи
-https://tinyurl.com/aleks-u-romki-40/13024/index.m3u8
+http://partner-tv.streamlabs.space/live/MM_Agata_Kristi_HD/index.m3u8?sid=CN8TXKVXH4XM
 #EXTINF:-1 group-title="Кино",Агата Кристи
 https://tinyurl.com/aleks-u-romki-61/13024/index.m3u8
+#EXTINF:-1 group-title="Кино",USSR 1941-1945
+http://partner-tv.streamlabs.space/live/MM_USSR_1941-1945_HD/index.m3u8?sid=CN8TXKVXH4XM
+#EXTINF:-1 group-title="Кино",Победа
+http://streamer.enchart.one/42/028cc960a492d22cfa9cdebdd00fe1b2626a7a94/782/stream.m3u8
 #EXTINF:-1 group-title="Кино",КиноАрм
 http://185.57.68.33:8091/255/index.m3u8
 #EXTINF:-1 group-title="Кино",Советское кино
@@ -229,39 +233,7 @@ https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
 https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
 #EXTINF:-1 group-title="Кино",Красная линия
 https://flussonic.mkpnet.ru/tv-3c6edc849aea7c07/video.m3u8
-#EXTINF:-1 group-title="Кино",Мужское кино
-https://str2.tvcom.uz/36/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Киномикс
-https://str2.tvcom.uz/3/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Киносвидание
-https://str5.tvcom.uz/72/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Наше Новое Кино
-https://str2.tvcom.uz/55/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Киносерия
-https://str2.tvcom.uz/93/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Индийское кино
-https://str2.tvcom.uz/67/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Кинопоказ
-https://str5.tvcom.uz/64/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Cinema
-https://str2.tvcom.uz/124/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Star Cinema
-https://str2.tvcom.uz/228/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",viju TV1000
-https://str5.tvcom.uz/65/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",viju Comedy
-https://str5.tvcom.uz/219/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Дорама
-https://str2.tvcom.uz/80/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Bollywood
-https://str5.tvcom.uz/185/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Русский бестселлер
-https://str5.tvcom.uz/210/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Русский детектив
-https://str5.tvcom.uz/211/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="Кино",Ретро ТВ
 
-https://str2.tvcom.uz/51/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="КиноЗал",Смотрим
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v3a1/mono.m3u8
 #EXTINF:-1 group-title="КиноЗал",Твоё ТВ
