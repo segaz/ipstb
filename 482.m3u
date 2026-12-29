@@ -189,8 +189,6 @@ https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
 https://tinyurl.com/aleks-u-romki-61/13024/index.m3u8
 #EXTINF:-1 group-title="Кино",Победа
 http://streamer.enchart.one/42/8e845bd272ee603dfea19faf3ff5d66b31501803/782/stream.m3u8
-#EXTINF:-1 group-title="Кино",КиноАрм
-http://185.57.68.33:8091/255/index.m3u8
 #EXTINF:-1 group-title="Кино",Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино",КиноСезон
