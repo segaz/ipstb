@@ -186,11 +186,9 @@ https://str2.tvcom.uz/159/index.m3u8?token=a47f68a410519c236aa2d97aa2563f
 #EXTINF:-1 group-title="Разные",Бобёр
 https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
 #EXTINF:-1 group-title="Кино",Агата Кристи
-https://tinyurl.com/aleks-u-romki-40/13024/index.m3u8
-#EXTINF:-1 group-title="Кино",Агата Кристи
 https://tinyurl.com/aleks-u-romki-61/13024/index.m3u8
 #EXTINF:-1 group-title="Кино",Победа
-http://streamer.enchart.one/42/028cc960a492d22cfa9cdebdd00fe1b2626a7a94/782/stream.m3u8
+http://streamer.enchart.one/42/8e845bd272ee603dfea19faf3ff5d66b31501803/782/stream.m3u8
 #EXTINF:-1 group-title="Кино",КиноАрм
 http://185.57.68.33:8091/255/index.m3u8
 #EXTINF:-1 group-title="Кино",Советское кино
@@ -229,20 +227,17 @@ https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
 https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
 #EXTINF:-1 group-title="Кино",Красная линия
 https://flussonic.mkpnet.ru/tv-3c6edc849aea7c07/video.m3u8
-
-#EXTINF:-1 group-title="КиноЗал",Смотрим
+#EXTINF:-1 group-title="Кино",Смотрим
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v3a1/mono.m3u8
-#EXTINF:-1 group-title="КиноЗал",Твоё ТВ
+#EXTINF:-1 group-title="Кино",Твоё ТВ
 http://tvoetv.space:8080/tvoetv/index.m3u8
-#EXTINF:-1 group-title="КиноЗал",Твоё ЮТВ
+#EXTINF:-1 group-title="Кино",Твоё ЮТВ
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8 
-#EXTINF:-1 group-title="КиноЗал",T+
+#EXTINF:-1 group-title="Кино",T+
 http://213.108.175.226/telplushd/index.m3u8
-#EXTINF:-1 group-title="КиноЗал",Cineman
+#EXTINF:-1 group-title="Кино",Cineman
 http://185.57.68.33:80/255/playlist.m3u8
-#EXTINF:-1 group-title="КиноЗал",KinPanor
-https://fl1003.bozztv.com/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="КиноЗал",LIVETVAZ
+#EXTINF:-1 group-title="Кино",LIVETVAZ
 https://tv.mobyservice.ru/livetv/index.m3u8
 
 #EXTINF: -1 group-title="Радиоlive",Хорошее настроение
